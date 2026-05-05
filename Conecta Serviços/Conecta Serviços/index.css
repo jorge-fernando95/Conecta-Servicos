@@ -1,0 +1,62 @@
+:root{
+    --fundo: #0A192F;
+    --ciano-destaque: #64FFDA;
+    --cartões: #112240;
+    --branco-gelo: #CCD6F6;
+    --azul-royal: #57cbff;
+}
+        body {
+            background-color: var(--fundo); /* Azul escuro do fundo */
+            color: #ffffff;
+            font-family: sans-serif;
+        }
+
+        .text-cyan {
+            color: var(--ciano-destaque); /* Cor turquesa dos títulos */
+        }
+
+        .calendar-container {
+            background-color: #000;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid #333;
+        }
+
+        .service-card {
+            background-color: var(--cartões);
+            border: 2px solid var(--ciano-destaque);
+            border-radius: 20px;
+            transition: transform 0.2s;
+            height: 100%;
+        }
+
+        .service-card:hover {
+            transform: scale(1.02);
+        }
+
+        .card-title-client {
+            color: var(--ciano-destaque);
+            font-weight: bold;
+        }
+
+        .info-label {
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+
+        .section-title {
+            margin-top: 2rem;
+            margin-bottom: 1.5rem;
+            font-weight: bold;
+        }
+
+        /* Ajuste para o ícone de menu no topo */
+        .top-menu-icon {
+            font-size: 2rem;
+            color: var(--azul-royal);
+            cursor: pointer;
+        }
+
+        .class {
+            border-color: var(--verde-destaque);
+        }

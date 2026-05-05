@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body class="d-flex align-items-center justify-content-center">
+
+    <div class="container">
+    <div class="row justify-content-center">
+        <div class="col-11 col-sm-10 col-md-8 col-lg-5 col-xl-4">
+            
+            <!-- Botão Voltar (Fora do card para não poluir o design interno) -->
+            <div class="text-start mb-3">
+                <a href="index.html" class="btn-voltar">
+                    &#10229; Voltar para o Início
+                </a>
+            </div>
+
+            <div class="card-login text-center">
+                <h1 class="fw-bold mb-4" style="font-size: 3.5rem;">Login</h1>
+
+                <form id="loginForm">
+                    <div class="mb-3">
+                        <select class="form-select fw-bold" id="tipoUsuario">
+                            <option selected>Selecione</option>
+                            <option value="1">Cliente</option>
+                            <option value="2">Funcionário</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="email" class="form-control fw-bold" id="email" placeholder="Email:">
+                    </div>
+
+                    <div class="mb-4">
+                        <input type="password" class="form-control fw-bold" id="senha" placeholder="Senha:">
+                    </div>
+
+                    <p class="mb-4">
+                        Não tem uma conta? 
+                        <a href="cadastro.html" class="link-cadastro">Cadastra-se</a>
+                    </p>
+
+                    <button type="submit" class="btn btn-cadastrar px-5"> 
+                        Cadastrar
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <script>
+        // Corrigido o ID para bater com o formulário
+        document.getElementById('loginForm').addEventListener('submit', function(event){
+            event.preventDefault();
+
+            const email = document.getElementById('email').value;
+            const tipo = document.getElementById('tipoUsuario').value;
+            const senha = document.getElementById('senha').value;
+
+            if(email === "" || senha === "" || tipo === "Selecione") {
+                alert("Por favor, preencha todos os campos!");
+            } else {
+                console.log("Dados capturados:", { email, tipo });
+                alert("Login realizado com sucesso!");
+                // Aqui entraria a sua ligação com o PHP futuramente
+            } 
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
