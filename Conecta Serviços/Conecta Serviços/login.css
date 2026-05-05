@@ -1,0 +1,68 @@
+body {
+    background-color: #051126; /* Azul bem escuro de fundo */
+    color: #ffffff;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card-login {
+    background-color: #112240; /* Cor fornecida */
+    border: 2px solid #57cbff; /* Azul claro da borda do card */
+    border-radius: 2.5rem;
+    padding: 3rem 2rem;
+    box-shadow: 0px 0px 20px rgba(87, 203, 255, 0.2);
+}
+
+.form-control, .form-select {
+    background-color: #112240 !important;
+    border: 2px solid #64ffda !important; /* Cor esverdeada fornecida */
+    border-radius: 50px;
+    color: #ffffff !important;
+    padding: 0.6rem 1.2rem;
+}
+
+/* Cor do texto dentro do placeholder */
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.btn-cadastrar {
+    background-color: #57cbff; /* Azul claro do botão */
+    border: none;
+    border-radius: 50px;
+    color: #112240;
+    font-weight: bold;
+    padding: 10px 40px;
+    font-size: 1.5rem;
+    transition: 0.3s;
+}
+
+.btn-cadastrar:hover {
+    background-color: #64ffda;
+    transform: scale(1.05);
+}
+
+.link-cadastro {
+    color: #57cbff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link-cadastro:hover {
+    text-decoration: underline;
+}
+.btn-voltar {
+    color: #64ffda; /* Cor esverdeada */
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-voltar:hover {
+    color: #57cbff; /* Muda para o azul claro no hover */
+    transform: translateX(-5px); /* Efeito suave de movimento para a esquerda */
+}
